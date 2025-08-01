@@ -1,0 +1,206 @@
+1. Dashboard & Navigation
+A left sidebar navigation menu with the following sections and icons:
+
+Menu (Pizzas) 🍕
+
+Drinks 🥤
+
+Customers 👤
+
+Orders 📦
+
+Delivery 🏍️
+
+Reports 📊
+
+Integrations 🔗
+
+End-of-Day Report 💵
+
+Top bar showing logged-in user, notifications, and search.
+
+Dashboard with key metrics:
+
+Total sales today
+
+Active orders
+
+Average delivery time
+
+2. Pizza Menu Management (Cardápio de Pizzas)
+Main screen:
+
+Grid or table listing all pizzas with columns:
+
+Pizza Image
+
+Name
+
+Description
+
+Sizes available (Broto, Média, Grande, Gigante)
+
+Prices per size
+
+Category (Savory, Sweet, Vegetarian, Vegan)
+
+Availability toggle
+
+Action buttons: Edit ✏️ | Delete 🗑️
+
+Floating Action Button (FAB) ➕ to Add New Pizza:
+
+Opens a modal form with fields:
+
+Name (text)
+
+Description (textarea)
+
+Sizes (multi-select)
+
+Price per size (numeric)
+
+Ingredients (multi-select or tags input)
+
+Category (dropdown: Savory, Sweet, Vegetarian, Vegan)
+
+Availability (toggle switch)
+
+Upload Pizza Image
+
+Save and Cancel buttons with clear visual feedback
+
+3. Drink Menu Management (Cardápio de Bebidas)
+List all drinks in cards or table with:
+
+Name
+
+Type (soda, juice, beer, etc.)
+
+Price
+
+Packaging (bottle, can, etc.)
+
+Edit/Delete buttons
+
+Add Drink Modal with:
+
+Name
+
+Type (dropdown)
+
+Price
+
+Packaging
+
+4. Customers Management (Clientes)
+Table view with search & filters:
+
+Name
+
+Address
+
+Phone
+
+Registration Date
+
+Order History (clickable icon 📜)
+
+Customer Detail Modal:
+
+Shows all info and past orders in a timeline
+
+Add Customer Modal:
+
+Name
+
+Address
+
+Phone
+
+5. Orders Management (Pedidos)
+Kanban board or table grouped by status:
+
+In Progress | Out for Delivery | Delivered | Canceled
+
+Order Card includes:
+
+Order type: Delivery, Takeout, Table (icon)
+
+Customer Name (clickable)
+
+Pizza & Drink list
+
+Status badge with color
+
+Payment method icon 💳 💵
+
+Estimated delivery time ⏱️
+
+Action buttons: Mark as Delivered ✅ | Cancel ❌
+
+AI Estimated Prep Time auto-updates based on history
+
+6. Delivery Management (Gerenciamento de Entregas)
+List of delivery staff with:
+
+Name
+
+Assigned Region
+
+Current Status (Available, On Delivery)
+
+Map integration (optional) to visualize deliveries in progress
+
+7. Reports and End-of-Day (Fechamento R$ + Relatórios)
+Financial summary cards:
+
+Total Revenue Today
+
+Discounts Applied
+
+Orders by Payment Method
+
+Charts for reports:
+
+Sales by Pizza Type
+
+Peak Hours
+
+Delivery Performance
+
+Export buttons for PDF/Excel
+
+8. Integrations (Integrações)
+Promotions Management UI:
+
+List active promotions
+
+Button ➕ Add Promotion with fields:
+
+Promotion Name
+
+Type (Discount %, Buy X Get Y, Seasonal)
+
+Duration (start & end date)
+
+Description
+
+AI Suggestions Panel:
+
+Recommend best promotions based on sales trends
+
+Suggest popular items to highlight on menu
+
+9. UX/UI Requirements
+Modern Material or Tailwind design
+
+Floating Action Buttons for adding new records
+
+Modals for adding/editing items in all sections
+
+Icons for all actions (Add, Edit, Delete, View)
+
+Hover effects and soft shadows for a premium dashboard look
+
+Responsive: works on desktop and tablet
